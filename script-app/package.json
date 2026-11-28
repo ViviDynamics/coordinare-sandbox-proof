@@ -1,0 +1,9 @@
+{
+  "name": "script-proof",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A page started by npm start, for the qa-script browser profile (ViviDynamics/coordinare#442)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
