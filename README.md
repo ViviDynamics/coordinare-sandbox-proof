@@ -11,3 +11,6 @@ Two QAre profiles point at it:
 
 Nothing here is a product. Issues and pull requests in this repository are
 test fixtures for coordinare runs.
+
+The browser profile seeds with a long sleep on purpose: it keeps a run alive long enough
+to kill and restart coordinare mid-job, and to probe the sandbox network while it runs.
