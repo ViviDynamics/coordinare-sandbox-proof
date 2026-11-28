@@ -1,0 +1,5 @@
+{
+  "command": "node qa-target/request.js api%2Fversion",
+  "outcome": "passed",
+  "exit_code": 0
+}
