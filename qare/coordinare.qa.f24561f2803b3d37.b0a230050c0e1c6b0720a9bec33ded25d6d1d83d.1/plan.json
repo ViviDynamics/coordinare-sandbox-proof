@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-f5feb9c29c4f",
+      "text": "A GET request to `/api/version` answers HTTP 200 with a JSON body whose `version` field is `\"1.1.0\"`",
+      "checks": [
+        {
+          "kind": "command",
+          "name": "request /api/version against the checked-out server and print status and body",
+          "command": "node qa-target/request.js api%2Fversion",
+          "inferred": true
+        },
+        {
+          "kind": "command",
+          "name": "app/server.js sets version 1.1.0 in the /api/version handler",
+          "command": "grep -n version:.*1.1.0 app/server.js",
+          "inferred": true
+        }
+      ],
+      "proofNote": "The target URL is api.github.com, not the app, so an http check would not reach it. The request script prints '<status> <body>', which should read '200 {\"version\":\"1.1.0\"}'. The grep checks the source for the version value."
+    },
+    {
+      "id": "ac-869a607e7b59",
+      "text": "The health path `/up` still answers HTTP 200 with the body `ok`",
+      "checks": [
+        {
+          "kind": "command",
+          "name": "GET /up through qa-target/request.js prints 200 ok",
+          "command": "node qa-target/request.js up",
+          "inferred": true
+        },
+        {
+          "kind": "command",
+          "name": "app/server.js still serves /up with status 200 and body ok",
+          "command": "grep -n -A2 /up app/server.js",
+          "inferred": true
+        }
+      ],
+      "proofNote": "The app under test is not booted at the target URL (it is the GitHub API), so an http check would hit the wrong host. The command check loads app/server.js from the checkout and prints the status and body, which should read `200 ok`."
+    }
+  ],
+  "usage": {
+    "inputTokens": 16610,
+    "outputTokens": 1425
+  },
+  "profileSource": "checkout"
+}

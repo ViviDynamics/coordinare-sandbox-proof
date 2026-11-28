@@ -1,0 +1,5 @@
+{
+  "command": "grep -n -A2 /up app/server.js",
+  "outcome": "passed",
+  "exit_code": 0
+}

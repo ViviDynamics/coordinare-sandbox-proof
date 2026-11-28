@@ -1,0 +1,5 @@
+{
+  "command": "node qa-target/request.js up",
+  "outcome": "passed",
+  "exit_code": 0
+}

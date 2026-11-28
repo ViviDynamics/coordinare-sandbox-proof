@@ -1,0 +1,5 @@
+{
+  "command": "node qa-target/request.js up",
+  "containment": "none",
+  "reason": "the profile declares no command that runs contained, so this run has no cell: the command ran with the network its step has and what it reached was not recorded"
+}
