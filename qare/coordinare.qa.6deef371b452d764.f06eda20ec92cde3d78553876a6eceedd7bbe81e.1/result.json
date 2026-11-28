@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1",
+  "verdict": "blocked",
+  "criteria": [
+    {
+      "id": "ac-3465946e54ce",
+      "outcome": "unverified",
+      "reason": "compose build exited 1: the profile's images did not build, so nothing was booted; its output ended: 1 | >>> FROM node:22-alpine | 2 |     WORKDIR /app | 3 |     COPY server.js . | -------------------- | failed to solve: node:22-alpine: failed to resolve source metadata for docker.io/library/node:22-alpine: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/reg…",
+      "evidence": [
+        "head/provision.log"
+      ],
+      "base": {
+        "outcome": "not-compared",
+        "reason": "the base side did not run: compose build exited 1: the profile's images did not build, so nothing was booted; its output ended: 1 | >>> FROM node:22-alpine | 2 |     WORKDIR /app | 3 |     COPY server.js . | -------------------- | failed to solve: node:22-alpine: failed to resolve source metadata for docker.io/library/node:22-alpine: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/reg…",
+        "evidence": [
+          "base/provision.log"
+        ]
+      }
+    },
+    {
+      "id": "ac-1f386700dd10",
+      "outcome": "unverified",
+      "reason": "compose build exited 1: the profile's images did not build, so nothing was booted; its output ended: 1 | >>> FROM node:22-alpine | 2 |     WORKDIR /app | 3 |     COPY server.js . | -------------------- | failed to solve: node:22-alpine: failed to resolve source metadata for docker.io/library/node:22-alpine: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/reg…",
+      "evidence": [
+        "head/provision.log"
+      ],
+      "base": {
+        "outcome": "not-compared",
+        "reason": "the base side did not run: compose build exited 1: the profile's images did not build, so nothing was booted; its output ended: 1 | >>> FROM node:22-alpine | 2 |     WORKDIR /app | 3 |     COPY server.js . | -------------------- | failed to solve: node:22-alpine: failed to resolve source metadata for docker.io/library/node:22-alpine: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/reg…",
+        "evidence": [
+          "base/provision.log"
+        ]
+      }
+    }
+  ],
+  "startedAt": "2026-11-28T03:17:16.787Z",
+  "job": {
+    "id": "coordinare.qa.6deef371b452d764.f06eda20ec92cde3d78553876a6eceedd7bbe81e.1"
+  },
+  "environment": {
+    "execution": "containerised",
+    "host": {
+      "os": "linux",
+      "arch": "x64",
+      "virtualisation": false
+    },
+    "versions": {
+      "qare": "2026.11.44",
+      "node": "22.23.5",
+      "nareContract": 3
+    }
+  },
+  "finishedAt": "2026-11-28T03:17:18.015Z",
+  "base": {
+    "ref": "e2a00b883a6c2976c1c1b9d56c6cac3b39e1920d",
+    "status": "not-executed",
+    "reason": "compose build exited 1: the profile's images did not build, so nothing was booted; its output ended: 1 | >>> FROM node:22-alpine | 2 |     WORKDIR /app | 3 |     COPY server.js . | -------------------- | failed to solve: node:22-alpine: failed to resolve source metadata for docker.io/library/node:22-alpine: failed to copy: httpReadSeeker: failed open: failed to do request: Get \"https://production.cloudfront.docker.com/registry-v2/docker/reg…"
+  }
+}

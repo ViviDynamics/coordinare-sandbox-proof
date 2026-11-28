@@ -1,0 +1,28 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 586B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 123B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:22-alpine
+#3 ERROR: failed to copy: httpReadSeeker: failed open: failed to do request: Get "https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/80/8049382e2048cff27289992d304206b4208b5b4f5110a19a5dbe21c18a0b8603/data?Expires=1795838837&Signature=Oo2Uq6A7N9AK5rysc0KwPMvSyN7Pu7rc7quF-3ij7JNH8K8so7nxRQHk9~aSZyqFsdMh2op9uimINJbRMHiDTcsMI4BQroZuBXTecvJem7fHy9TRHAVHg2bNmxk~mh4uIOrXSU-Ctl0NqHYn0XMzmQ8NsdoxNy0MIrheKqdNrWad-FwUap4DABwLRfxb4TBS-CQJNPT6YXenkzztsmz0TfuAz2x1XV6wLaiK0XB5YU4358o20cKLRcpirflvn0J8Fe2Yfpo34gr7--spc291kSxnbJOR5ETf17alBj9hjaKOmAVCAOZW9Mqtjcuvpy-7HDslHVcRsZr1kEkTiNqkxQ__&Key-Pair-Id=K31B9XRZB58O8Z": Forbidden
+------
+ > [internal] load metadata for docker.io/library/node:22-alpine:
+------
+ Image qare-4dc90581-a693-4420-aaf3-03df8446341a-web Building 
+Dockerfile:1
+
+--------------------
+
+   1 | >>> FROM node:22-alpine
+
+   2 |     WORKDIR /app
+
+   3 |     COPY server.js .
+
+--------------------
+
+failed to solve: node:22-alpine: failed to resolve source metadata for docker.io/library/node:22-alpine: failed to copy: httpReadSeeker: failed open: failed to do request: Get "https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/80/8049382e2048cff27289992d304206b4208b5b4f5110a19a5dbe21c18a0b8603/data?Expires=1795838837&Signature=Oo2Uq6A7N9AK5rysc0KwPMvSyN7Pu7rc7quF-3ij7JNH8K8so7nxRQHk9~aSZyqFsdMh2op9uimINJbRMHiDTcsMI4BQroZuBXTecvJem7fHy9TRHAVHg2bNmxk~mh4uIOrXSU-Ctl0NqHYn0XMzmQ8NsdoxNy0MIrheKqdNrWad-FwUap4DABwLRfxb4TBS-CQJNPT6YXenkzztsmz0TfuAz2x1XV6wLaiK0XB5YU4358o20cKLRcpirflvn0J8Fe2Yfpo34gr7--spc291kSxnbJOR5ETf17alBj9hjaKOmAVCAOZW9Mqtjcuvpy-7HDslHVcRsZr1kEkTiNqkxQ__&Key-Pair-Id=K31B9XRZB58O8Z": Forbidden
+
