@@ -14,3 +14,4 @@ test fixtures for coordinare runs.
 
 The browser profile seeds with a long sleep on purpose: it keeps a run alive long enough
 to kill and restart coordinare mid-job, and to probe the sandbox network while it runs.
+Issues and pull requests here are fixtures for coordinare runs; nothing is merged from them.
