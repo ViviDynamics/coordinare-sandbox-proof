@@ -1,0 +1,38 @@
+{
+  "check": "Home page has no new accessibility violations",
+  "asked": "inferred: the planner added it",
+  "side": "head",
+  "standard": "wcag22aa",
+  "fail": [
+    "serious",
+    "critical"
+  ],
+  "accept": [],
+  "engine": {
+    "name": "axe-core",
+    "version": "4.13.0"
+  },
+  "comparison": {
+    "with": "base"
+  },
+  "audits": [
+    {
+      "point": 0,
+      "page": "/",
+      "url": "http://localhost:34033/",
+      "width": 1280,
+      "theme": "light",
+      "violations": 0,
+      "incomplete": 0
+    }
+  ],
+  "findings": [],
+  "counts": {
+    "new": 0,
+    "existing": 0,
+    "accepted": 0,
+    "reported": 0,
+    "uncompared": 0
+  },
+  "outcome": "passed"
+}

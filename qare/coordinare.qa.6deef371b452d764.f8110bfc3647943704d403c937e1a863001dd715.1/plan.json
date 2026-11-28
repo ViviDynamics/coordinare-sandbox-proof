@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-3465946e54ce",
+      "text": "On the home page, clicking the \"Greet\" button shows the text \"Hello from the sandbox\" under the button",
+      "checks": [
+        {
+          "kind": "flow",
+          "name": "Greet button shows the greeting on the home page",
+          "actions": [
+            {
+              "action": "open",
+              "url": "/"
+            },
+            {
+              "action": "assertElement",
+              "element": {
+                "role": "button",
+                "name": "Greet"
+              }
+            },
+            {
+              "action": "click",
+              "element": {
+                "role": "button",
+                "name": "Greet"
+              }
+            },
+            {
+              "action": "assertText",
+              "text": "Hello from the sandbox"
+            }
+          ]
+        },
+        {
+          "kind": "a11y",
+          "name": "Home page has no new accessibility violations",
+          "url": "/",
+          "inferred": true
+        }
+      ]
+    },
+    {
+      "id": "ac-1f386700dd10",
+      "text": "Before the button is clicked, the home page shows the heading \"Sandbox proof\" and no greeting text",
+      "checks": [
+        {
+          "kind": "flow",
+          "name": "Home page shows heading before any click",
+          "actions": [
+            {
+              "action": "open",
+              "url": "/"
+            },
+            {
+              "action": "assertElement",
+              "element": {
+                "role": "heading",
+                "name": "Sandbox proof"
+              }
+            },
+            {
+              "action": "assertText",
+              "text": "Sandbox proof"
+            }
+          ]
+        },
+        {
+          "kind": "http",
+          "name": "Server page source has an empty greeting paragraph and no greeting text before click",
+          "method": "GET",
+          "path": "/",
+          "expect": {
+            "status": 200,
+            "headers": [
+              {
+                "name": "content-type",
+                "contains": "html"
+              }
+            ]
+          },
+          "inferred": true
+        },
+        {
+          "kind": "command",
+          "name": "Greeting text appears in the page script only, not in the initial markup",
+          "command": "grep -n greeting app/server.js",
+          "inferred": true
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "inputTokens": 11451,
+    "outputTokens": 559
+  },
+  "profileSource": "checkout"
+}
