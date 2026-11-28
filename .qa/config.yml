@@ -9,5 +9,5 @@ visual:
   themes: [light]
 suites:
   - name: in-service
-    command: "docker compose -p qare-{{run.id}} -f compose.yaml exec -T web node -e \"require('node:http').get('http://127.0.0.1:3000/up', r => process.exit(r.statusCode === 200 ? 0 : 1))\""
+    command: "docker compose -p qare-{{run.id}} -f compose.yaml exec -T web wget -q -O - http://127.0.0.1:3000/up"
     kind: command
