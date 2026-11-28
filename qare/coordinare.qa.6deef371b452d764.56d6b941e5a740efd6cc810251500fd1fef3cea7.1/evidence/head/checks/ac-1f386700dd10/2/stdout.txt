@@ -1,0 +1,2 @@
+11:      <p id="greeting" aria-live="polite"></p>
+15:        document.getElementById('greeting').textContent = 'Hello from the sandbox'
