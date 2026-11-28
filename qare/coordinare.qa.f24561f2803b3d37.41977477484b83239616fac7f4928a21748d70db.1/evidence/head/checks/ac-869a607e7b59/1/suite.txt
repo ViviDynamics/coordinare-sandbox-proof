@@ -1,0 +1,9 @@
+{
+  "suite": "in-service",
+  "command": "docker compose -p qare-3b88c775-8842-406b-b116-0d5d73aea5b6 -f compose.yaml exec -T web node -e \"require('node:http').get('http://127.0.0.1:3000/up', r => process.exit(r.statusCode === 200 ? 0 : 1))\"",
+  "containment": "none",
+  "note": "a suite runs uncontained, so it may reach for whatever its step can reach and its traffic is not recorded",
+  "outcome": "failed",
+  "exit_code": 1,
+  "reason": "suite in-service exited 1; stderr ended: at evalTypeScript (node:internal/process/execution:256:22) / at node:internal/main/eval_string:74:3 / Node.js v22.23.5"
+}

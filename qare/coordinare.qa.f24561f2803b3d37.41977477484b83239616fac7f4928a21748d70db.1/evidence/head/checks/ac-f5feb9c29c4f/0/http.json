@@ -1,0 +1,22 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:39453/api/version",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "connection": "keep-alive",
+      "content-type": "application/json",
+      "date": "Sat, 28 Nov 2026 02:09:47 GMT",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked"
+    },
+    "body": {
+      "version": "1.1.0"
+    }
+  },
+  "failures": [],
+  "outcome": "passed"
+}
