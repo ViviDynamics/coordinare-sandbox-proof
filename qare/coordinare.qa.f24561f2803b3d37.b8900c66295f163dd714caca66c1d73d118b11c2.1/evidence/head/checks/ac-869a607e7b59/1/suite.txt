@@ -1,0 +1,8 @@
+{
+  "suite": "in-service",
+  "command": "docker compose -p qare-101ccab7-3be6-404b-ac19-3fb49ef8dd38 -f compose.yaml exec -T web wget -q -O - http://127.0.0.1:3000/up",
+  "containment": "none",
+  "note": "a suite runs uncontained, so it may reach for whatever its step can reach and its traffic is not recorded",
+  "outcome": "passed",
+  "exit_code": 0
+}
