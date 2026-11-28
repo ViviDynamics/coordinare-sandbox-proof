@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-f5feb9c29c4f",
+      "text": "A GET request to `/api/version` answers HTTP 200 with a JSON body whose `version` field is `\"1.1.0\"`",
+      "unplannable": "No runnable check can observe this. The behaviour exists only while app/server.js is running, and no app is booted for this run. An http check would be sent to the target, https://api.github.com, which is not this app and would answer 404 whatever the change does. QA.md's own approach needs `node -e`, which command checks forbid, and no repository script among the declared inputs starts the server and requests the path. A grep of app/server.js would only show that the route text exists, not what the server answers. A script that loads the server and requests /api/version, or a profile that boots the app, would make this plannable."
+    },
+    {
+      "id": "ac-869a607e7b59",
+      "text": "The health path `/up` still answers HTTP 200 with the body `ok`",
+      "checks": [
+        {
+          "kind": "command",
+          "name": "server.js still routes /up",
+          "command": "grep -n req.url.*/up app/server.js",
+          "inferred": true
+        },
+        {
+          "kind": "command",
+          "name": "server.js still ends the response with the body ok",
+          "command": "grep -n res.end.*ok app/server.js",
+          "inferred": true
+        }
+      ],
+      "proofNote": "No script in the repository can load the server and request /up, and inline code (node -e, as in QA.md's example) is not allowed. An http check would hit https://api.github.com, which is not the app. These two greps only show the /up route and the 'ok' body are still in app/server.js; they do not show the live status is 200."
+    }
+  ],
+  "usage": {
+    "inputTokens": 10101,
+    "outputTokens": 1426
+  },
+  "profileSource": "checkout"
+}
