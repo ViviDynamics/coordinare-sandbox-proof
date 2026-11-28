@@ -23,6 +23,10 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, { 'content-type': 'text/plain' })
     return res.end('ok')
   }
+  if (req.url === '/api/version') {
+    res.writeHead(200, { 'content-type': 'application/json' })
+    return res.end(JSON.stringify({ version: '1.1.0' }))
+  }
   if (req.url === '/') {
     res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' })
     return res.end(page)
