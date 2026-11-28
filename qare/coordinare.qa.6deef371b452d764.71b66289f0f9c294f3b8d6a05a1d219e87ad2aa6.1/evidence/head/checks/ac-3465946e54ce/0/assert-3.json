@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "assertedText": "Hello from the sandbox",
+  "snapshot": {
+    "role": "document",
+    "states": {},
+    "path": "document",
+    "children": [
+      {
+        "role": "main",
+        "states": {},
+        "path": "document/main",
+        "children": [
+          {
+            "role": "heading",
+            "name": "Sandbox proof",
+            "states": {
+              "level": 1
+            },
+            "path": "document/main/heading \"Sandbox proof\"",
+            "children": []
+          },
+          {
+            "role": "button",
+            "name": "Greet",
+            "states": {},
+            "path": "document/main/button \"Greet\"",
+            "children": []
+          },
+          {
+            "role": "paragraph",
+            "states": {},
+            "path": "document/main/paragraph",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "findings": []
+}

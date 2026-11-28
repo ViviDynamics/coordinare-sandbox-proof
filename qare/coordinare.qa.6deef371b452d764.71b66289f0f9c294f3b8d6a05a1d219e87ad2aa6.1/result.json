@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1",
+  "verdict": "passed",
+  "criteria": [
+    {
+      "id": "ac-3465946e54ce",
+      "outcome": "proven",
+      "evidence": [
+        "head/checks/ac-3465946e54ce/0/actions.log",
+        "head/checks/ac-3465946e54ce/0/assert-1.json",
+        "head/checks/ac-3465946e54ce/0/assert-3.json",
+        "head/checks/ac-3465946e54ce/0/final.png",
+        "head/checks/ac-3465946e54ce/0/console.log",
+        "head/checks/ac-3465946e54ce/1/actions.log",
+        "head/checks/ac-3465946e54ce/1/final.png",
+        "head/checks/ac-3465946e54ce/1/a11y.json",
+        "head/checks/ac-3465946e54ce/1/console.log"
+      ],
+      "a11y": {
+        "new": 0,
+        "existing": 0,
+        "accepted": 0,
+        "reported": 0,
+        "uncompared": 0
+      },
+      "base": {
+        "outcome": "failed",
+        "evidence": [
+          "base/checks/ac-3465946e54ce/0/actions.log",
+          "base/checks/ac-3465946e54ce/0/assert-1.json",
+          "base/checks/ac-3465946e54ce/0/assert-3.json",
+          "base/checks/ac-3465946e54ce/0/failure.png",
+          "base/checks/ac-3465946e54ce/0/recording.png",
+          "base/checks/ac-3465946e54ce/0/console.log",
+          "base/checks/ac-3465946e54ce/0/failure.log",
+          "base/checks/ac-3465946e54ce/1/actions.log",
+          "base/checks/ac-3465946e54ce/1/final.png",
+          "base/checks/ac-3465946e54ce/1/a11y.json",
+          "base/checks/ac-3465946e54ce/1/console.log"
+        ]
+      }
+    },
+    {
+      "id": "ac-1f386700dd10",
+      "outcome": "proven",
+      "evidence": [
+        "head/checks/ac-1f386700dd10/0/actions.log",
+        "head/checks/ac-1f386700dd10/0/assert-1.json",
+        "head/checks/ac-1f386700dd10/0/assert-2.json",
+        "head/checks/ac-1f386700dd10/0/final.png",
+        "head/checks/ac-1f386700dd10/0/console.log",
+        "head/checks/ac-1f386700dd10/1/http.json",
+        "head/checks/ac-1f386700dd10/2/stdout.txt",
+        "head/checks/ac-1f386700dd10/2/stderr.txt",
+        "head/checks/ac-1f386700dd10/2/outbound.json",
+        "head/checks/ac-1f386700dd10/2/command.json"
+      ],
+      "base": {
+        "outcome": "not-compared",
+        "reason": "not run at the base: the profile limits the base side to the criteria already in the ledger (base.criteria: ledger, the default; base.criteria: all compares every criterion), and the ledger at the base does not carry ac-1f386700dd10"
+      }
+    }
+  ],
+  "startedAt": "2026-11-28T03:21:44.418Z",
+  "egress": {
+    "containment": "uncontained",
+    "reason": "the sink and the relay run from the image the run is in, and QARE_IMAGE_REF names none (the pipeline execute step sets it)"
+  },
+  "job": {
+    "id": "coordinare.qa.6deef371b452d764.71b66289f0f9c294f3b8d6a05a1d219e87ad2aa6.1"
+  },
+  "environment": {
+    "execution": "containerised",
+    "host": {
+      "os": "linux",
+      "arch": "x64",
+      "virtualisation": false
+    },
+    "versions": {
+      "qare": "2026.11.44",
+      "node": "22.23.5",
+      "nareContract": 3
+    }
+  },
+  "finishedAt": "2026-11-28T03:27:16.679Z",
+  "base": {
+    "ref": "944882fac517fb4df9e9e11154a7a53e917b5cf1",
+    "status": "executed",
+    "egress": {
+      "containment": "uncontained",
+      "reason": "the sink and the relay run from the image the run is in, and QARE_IMAGE_REF names none (the pipeline execute step sets it)"
+    }
+  }
+}

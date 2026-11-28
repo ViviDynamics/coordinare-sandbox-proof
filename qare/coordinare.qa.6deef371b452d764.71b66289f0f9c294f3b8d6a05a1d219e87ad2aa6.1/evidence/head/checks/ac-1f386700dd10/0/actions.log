@@ -1,0 +1,8 @@
+action 0: open http://localhost:38525/
+snapshot assert-1.json: document
+action 1: assert the element role=heading name=Sandbox proof is visible
+snapshot assert-2.json: document
+action 2: assert text "Sandbox proof" is visible
+screenshot final.png
+recording not kept: the flow passed (4 frames taken)
+trace kept out of the published evidence (redaction cannot read a zip): /home/proof/proof/state/stage-providers/qare/coordinare.qa.6deef371b452d764.71b66289f0f9c294f3b8d6a05a1d219e87ad2aa6.1/traces/head/checks/ac-1f386700dd10/0/trace.zip

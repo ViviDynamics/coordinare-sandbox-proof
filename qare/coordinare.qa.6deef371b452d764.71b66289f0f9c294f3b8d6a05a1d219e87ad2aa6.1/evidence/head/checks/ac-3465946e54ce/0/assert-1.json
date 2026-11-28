@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "assertedText": "Greet",
+  "snapshot": {
+    "role": "document",
+    "states": {},
+    "path": "document",
+    "children": [
+      {
+        "role": "main",
+        "states": {},
+        "path": "document/main",
+        "children": [
+          {
+            "role": "button",
+            "name": "Greet",
+            "states": {},
+            "path": "document/main/button \"Greet\"",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "findings": []
+}

@@ -1,0 +1,5 @@
+{
+  "command": "grep -n greeting app/server.js",
+  "outcome": "passed",
+  "exit_code": 0
+}
