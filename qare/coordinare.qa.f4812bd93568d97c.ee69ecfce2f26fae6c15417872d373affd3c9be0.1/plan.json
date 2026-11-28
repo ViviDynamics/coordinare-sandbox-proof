@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-5d3e905967e5",
+      "text": "Opening `/` in a browser shows the heading \"Script proof\" and a \"Greet\" button",
+      "checks": [
+        {
+          "kind": "flow",
+          "name": "Root page shows the Script proof heading and a Greet button",
+          "actions": [
+            {
+              "action": "open",
+              "url": "/"
+            },
+            {
+              "action": "assertElement",
+              "element": {
+                "role": "heading",
+                "name": "Script proof"
+              }
+            },
+            {
+              "action": "assertText",
+              "text": "Script proof"
+            },
+            {
+              "action": "assertElement",
+              "element": {
+                "role": "button",
+                "name": "Greet"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "a11y",
+          "name": "Root page accessibility audit",
+          "url": "/",
+          "inferred": true
+        }
+      ]
+    },
+    {
+      "id": "ac-6140c626c9a4",
+      "text": "Clicking \"Greet\" shows the text \"Hello from npm start\" on the page",
+      "checks": [
+        {
+          "kind": "flow",
+          "name": "Greet button shows greeting text",
+          "actions": [
+            {
+              "action": "open",
+              "url": "/"
+            },
+            {
+              "action": "click",
+              "element": {
+                "role": "button",
+                "name": "Greet"
+              }
+            },
+            {
+              "action": "assertText",
+              "text": "Hello from npm start"
+            }
+          ]
+        },
+        {
+          "kind": "a11y",
+          "name": "Page has no new accessibility violations",
+          "url": "/",
+          "inferred": true
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "inputTokens": 14460,
+    "outputTokens": 442
+  },
+  "profileSource": "checkout"
+}
