@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:33157/up",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "connection": "keep-alive",
+      "content-type": "text/plain",
+      "date": "Sat, 28 Nov 2026 02:40:43 GMT",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked"
+    },
+    "body": "ok"
+  },
+  "failures": [],
+  "outcome": "passed"
+}

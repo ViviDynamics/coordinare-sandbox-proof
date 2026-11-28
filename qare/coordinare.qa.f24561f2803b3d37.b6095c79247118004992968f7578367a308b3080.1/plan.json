@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-f5feb9c29c4f",
+      "text": "A GET request to `/api/version` answers HTTP 200 with a JSON body whose `version` field is `\"1.1.0\"`",
+      "checks": [
+        {
+          "kind": "http",
+          "name": "GET /api/version answers 200 with version 1.1.0",
+          "method": "GET",
+          "path": "/api/version",
+          "expect": {
+            "status": 200,
+            "json": [
+              {
+                "path": "version",
+                "equals": "1.1.0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ac-869a607e7b59",
+      "text": "The health path `/up` still answers HTTP 200 with the body `ok`",
+      "checks": [
+        {
+          "kind": "flow",
+          "name": "in-service health check runs /up inside the web container",
+          "suite": "in-service",
+          "inferred": true
+        },
+        {
+          "kind": "http",
+          "name": "GET /up answers 200",
+          "method": "GET",
+          "path": "/up",
+          "expect": {
+            "status": 200,
+            "headers": [
+              {
+                "name": "content-type",
+                "contains": "text/plain"
+              }
+            ]
+          },
+          "inferred": true
+        }
+      ],
+      "proofNote": "The http check judges only status and headers, since no body matcher exists for plain text. The in-service suite fetches /up with wget and prints the body, which shows the `ok` text."
+    }
+  ],
+  "usage": {
+    "inputTokens": 9021,
+    "outputTokens": 420
+  },
+  "profileSource": "checkout"
+}
