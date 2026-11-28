@@ -4,6 +4,9 @@ app:
   health: { http: "http://localhost:{{run.app_port}}/up", timeout: 180s }
   seed: { command: "true" }
 stubs: []
+visual:
+  widths: [1280]
+  themes: [light]
 suites:
   - name: in-service
     command: "docker compose -p qare-{{run.id}} -f compose.yaml exec -T web node -e \"require('node:http').get('http://127.0.0.1:3000/up', r => process.exit(r.statusCode === 200 ? 0 : 1))\""
