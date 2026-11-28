@@ -12,7 +12,7 @@ const page = `<!doctype html>
     </main>
     <script>
       document.getElementById('greet').addEventListener('click', () => {
-        document.getElementById('greeting').textContent = 'Hello'
+        document.getElementById('greeting').textContent = 'Hello from the sandbox'
       })
     </script>
   </body>
