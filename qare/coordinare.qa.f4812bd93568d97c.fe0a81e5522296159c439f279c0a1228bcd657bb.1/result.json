@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1",
+  "verdict": "passed",
+  "criteria": [
+    {
+      "id": "ac-5d3e905967e5",
+      "outcome": "proven",
+      "evidence": [
+        "head/checks/ac-5d3e905967e5/0/actions.log",
+        "head/checks/ac-5d3e905967e5/0/assert-1.json",
+        "head/checks/ac-5d3e905967e5/0/assert-2.json",
+        "head/checks/ac-5d3e905967e5/0/assert-3.json",
+        "head/checks/ac-5d3e905967e5/0/final.png",
+        "head/checks/ac-5d3e905967e5/0/console.log",
+        "head/checks/ac-5d3e905967e5/1/actions.log",
+        "head/checks/ac-5d3e905967e5/1/final.png",
+        "head/checks/ac-5d3e905967e5/1/a11y.json",
+        "head/checks/ac-5d3e905967e5/1/console.log"
+      ],
+      "a11y": {
+        "new": 0,
+        "existing": 0,
+        "accepted": 0,
+        "reported": 0,
+        "uncompared": 0
+      },
+      "base": {
+        "outcome": "not-compared",
+        "reason": "the base side did not run: the base revision has no usable .qa/ profile, so nothing boots at the base: QA.md: the .qa/ profile instructions is required but missing at /tmp/coordinare-stage-f_wcyidy/base/qa-script/QA.md"
+      }
+    },
+    {
+      "id": "ac-6140c626c9a4",
+      "outcome": "proven",
+      "evidence": [
+        "head/checks/ac-6140c626c9a4/0/actions.log",
+        "head/checks/ac-6140c626c9a4/0/assert-2.json",
+        "head/checks/ac-6140c626c9a4/0/final.png",
+        "head/checks/ac-6140c626c9a4/0/console.log"
+      ],
+      "base": {
+        "outcome": "not-compared",
+        "reason": "the base side did not run: the base revision has no usable .qa/ profile, so nothing boots at the base: QA.md: the .qa/ profile instructions is required but missing at /tmp/coordinare-stage-f_wcyidy/base/qa-script/QA.md"
+      }
+    }
+  ],
+  "startedAt": "2026-11-28T19:28:06.911Z",
+  "egress": {
+    "containment": "uncontained",
+    "reason": "the sink and the relay run from the image the run is in, and QARE_IMAGE_REF names none (the pipeline execute step sets it)"
+  },
+  "job": {
+    "id": "coordinare.qa.f4812bd93568d97c.fe0a81e5522296159c439f279c0a1228bcd657bb.1"
+  },
+  "environment": {
+    "execution": "containerised",
+    "host": {
+      "os": "linux",
+      "arch": "x64",
+      "virtualisation": false
+    },
+    "versions": {
+      "qare": "2026.11.45",
+      "node": "22.23.5",
+      "nareContract": 4
+    }
+  },
+  "finishedAt": "2026-11-28T19:28:16.372Z",
+  "base": {
+    "ref": "d0ac7dd4001662747311b8cacf4693a761a2315b",
+    "status": "not-executed",
+    "reason": "the base revision has no usable .qa/ profile, so nothing boots at the base: QA.md: the .qa/ profile instructions is required but missing at /tmp/coordinare-stage-f_wcyidy/base/qa-script/QA.md"
+  }
+}

@@ -1,0 +1,5 @@
+action 0: open http://localhost:45723/
+a11y audit after action 0 at 1280xlight: 0 violation(s)
+screenshot final.png
+recording not kept: the flow passed (2 frames taken)
+trace kept out of the published evidence (redaction cannot read a zip): /home/proof/run/state/stage-providers/qare/coordinare.qa.f4812bd93568d97c.fe0a81e5522296159c439f279c0a1228bcd657bb.1/traces/head/checks/ac-5d3e905967e5/1/trace.zip

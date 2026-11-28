@@ -1,0 +1,39 @@
+{
+  "check": "Accessibility audit of /",
+  "asked": "inferred: the planner added it",
+  "side": "head",
+  "standard": "wcag22aa",
+  "fail": [
+    "serious",
+    "critical"
+  ],
+  "accept": [],
+  "engine": {
+    "name": "axe-core",
+    "version": "4.13.0"
+  },
+  "comparison": {
+    "with": "nothing",
+    "reason": "no base audit to compare with: the base side did not run: the base revision has no usable .qa/ profile, so nothing boots at the base: QA.md: the .qa/ profile instructions is required but missing at /tmp/coordinare-stage-f_wcyidy/base/qa-script/QA.md"
+  },
+  "audits": [
+    {
+      "point": 0,
+      "page": "/",
+      "url": "http://localhost:45723/",
+      "width": 1280,
+      "theme": "light",
+      "violations": 0,
+      "incomplete": 0
+    }
+  ],
+  "findings": [],
+  "counts": {
+    "new": 0,
+    "existing": 0,
+    "accepted": 0,
+    "reported": 0,
+    "uncompared": 0
+  },
+  "outcome": "passed"
+}

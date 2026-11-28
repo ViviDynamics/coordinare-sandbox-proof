@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "assertedText": "Hello from npm start",
+  "snapshot": {
+    "role": "document",
+    "states": {},
+    "path": "document",
+    "children": [
+      {
+        "role": "main",
+        "states": {},
+        "path": "document/main",
+        "children": [
+          {
+            "role": "heading",
+            "name": "Script proof",
+            "states": {
+              "level": 1
+            },
+            "path": "document/main/heading \"Script proof\"",
+            "children": []
+          },
+          {
+            "role": "button",
+            "name": "Greet",
+            "states": {},
+            "path": "document/main/button \"Greet\"",
+            "children": []
+          },
+          {
+            "role": "paragraph",
+            "states": {},
+            "path": "document/main/paragraph",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "findings": []
+}

@@ -1,0 +1,7 @@
+action 0: open http://localhost:45723/
+action 1: click role=button name=Greet
+snapshot assert-2.json: document
+action 2: assert text "Hello from npm start" is visible
+screenshot final.png
+recording not kept: the flow passed (4 frames taken)
+trace kept out of the published evidence (redaction cannot read a zip): /home/proof/run/state/stage-providers/qare/coordinare.qa.f4812bd93568d97c.fe0a81e5522296159c439f279c0a1228bcd657bb.1/traces/head/checks/ac-6140c626c9a4/0/trace.zip

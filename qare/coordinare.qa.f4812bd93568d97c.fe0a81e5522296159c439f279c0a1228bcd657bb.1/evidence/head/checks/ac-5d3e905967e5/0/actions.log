@@ -1,0 +1,10 @@
+action 0: open http://localhost:45723/
+snapshot assert-1.json: document
+action 1: assert the element role=heading name=Script proof is visible
+snapshot assert-2.json: document
+action 2: assert text "Script proof" is visible
+snapshot assert-3.json: document
+action 3: assert the element role=button name=Greet is visible
+screenshot final.png
+recording not kept: the flow passed (5 frames taken)
+trace kept out of the published evidence (redaction cannot read a zip): /home/proof/run/state/stage-providers/qare/coordinare.qa.f4812bd93568d97c.fe0a81e5522296159c439f279c0a1228bcd657bb.1/traces/head/checks/ac-5d3e905967e5/0/trace.zip
