@@ -1,0 +1,7 @@
+# A profile that boots no app and needs no Docker, for QAre stage jobs without the
+# sandbox (coordinare#449 check G). The target is only there to satisfy the health
+# check; the criteria are proved by command checks that start app/server.js themselves.
+target:
+  url: https://api.github.com/repos/ViviDynamics/coordinare-sandbox-proof
+  health: { http: "https://api.github.com/zen", timeout: 60s }
+suites: []
