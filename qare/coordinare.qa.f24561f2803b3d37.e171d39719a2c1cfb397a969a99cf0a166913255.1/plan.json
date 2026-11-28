@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-f5feb9c29c4f",
+      "text": "A GET request to `/api/version` answers HTTP 200 with a JSON body whose `version` field is `\"1.1.0\"`",
+      "checks": [
+        {
+          "kind": "command",
+          "name": "Request /api/version from the checkout's server and print status and body",
+          "command": "node qa-target/request.js api%2Fversion",
+          "inferred": true
+        },
+        {
+          "kind": "command",
+          "name": "Server source returns version 1.1.0 on the /api/version route",
+          "command": "grep -n version.*1.1.0 app/server.js",
+          "inferred": true
+        }
+      ],
+      "proofNote": "An http check would go to the target at api.github.com, not to this app, and QA.md says not to check app behaviour there. The command check boots app/server.js and prints the status and body (expected `200 {\"version\":\"1.1.0\"}`). The grep only supports that output."
+    },
+    {
+      "id": "ac-869a607e7b59",
+      "text": "The health path `/up` still answers HTTP 200 with the body `ok`",
+      "checks": [
+        {
+          "kind": "command",
+          "name": "GET /up through the checkout's server answers 200 ok",
+          "command": "node qa-target/request.js up",
+          "inferred": true
+        }
+      ],
+      "proofNote": "The target URL is the GitHub API, not the app, so an http check would hit the wrong server. The command check loads app/server.js from the checkout and prints the status and body; the expected output is `200 ok`."
+    }
+  ],
+  "usage": {
+    "inputTokens": 10995,
+    "outputTokens": 730
+  },
+  "profileSource": "checkout"
+}
