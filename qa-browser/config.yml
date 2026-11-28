@@ -5,7 +5,7 @@ app:
   health: { http: "http://localhost:{{run.app_port}}/up", timeout: 180s }
   # The seed only waits, so a run lasts long enough to kill and restart coordinare
   # mid-job (coordinare#435 criterion: no sandbox left behind after a restart).
-  seed: { command: "sleep 75" }
+  seed: { command: "sleep 150" }
 stubs: []
 visual:
   widths: [1280]
