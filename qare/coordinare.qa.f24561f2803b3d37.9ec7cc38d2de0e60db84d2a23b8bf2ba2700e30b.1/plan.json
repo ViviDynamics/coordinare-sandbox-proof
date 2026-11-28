@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1",
+  "criteria": [
+    {
+      "id": "ac-f5feb9c29c4f",
+      "text": "A GET request to `/api/version` answers HTTP 200 with a JSON body whose `version` field is `\"1.1.0\"`",
+      "unplannable": "planning failed (PlanStepError: the model could not produce a usable plan: criterion ac-f5feb9c29c4f command check \"Request /api/version from the checkout's server and print status and body (expect: 200 {\"version\":\"1.1.0\"})\": api/version is not among the declared run inputs. A command check may read only the declared run inputs (qa-target, app/server.js, qa-target/QA.md, qa-target/config.yml, qa-target/request.js); rewrite the command against them, or mark the criterion unplannable.)"
+    },
+    {
+      "id": "ac-869a607e7b59",
+      "text": "The health path `/up` still answers HTTP 200 with the body `ok`",
+      "checks": [
+        {
+          "kind": "command",
+          "name": "health path /up answers 200 ok from the checkout's server",
+          "command": "node qa-target/request.js up",
+          "inferred": true
+        }
+      ],
+      "proofNote": "The target URL is the GitHub API and does not serve the app, so an http check against it would not observe app/server.js. The command check loads the server from the checkout and prints the status and body; the expected output is `200 ok`."
+    }
+  ],
+  "usage": {
+    "inputTokens": 16370,
+    "outputTokens": 1501
+  },
+  "profileSource": "checkout"
+}
