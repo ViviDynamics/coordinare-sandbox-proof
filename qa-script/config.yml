@@ -1,0 +1,13 @@
+# A browser profile whose app starts from a package.json script (ViviDynamics/coordinare#442).
+# QAre boots it by command: it builds the checkout on the named image and runs `npm start`
+# in script-app/, with PORT set to the port below.
+flavour: web
+app:
+  boot: { command: "npm --prefix script-app start", image: "node:22-alpine", port: 3000 }
+  health: { http: "http://localhost:{{run.app_port}}/up", timeout: 180s }
+  seed: { command: "true" }
+stubs: []
+visual:
+  widths: [1280]
+  themes: [light]
+suites: []

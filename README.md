@@ -8,6 +8,9 @@ Two QAre profiles point at it:
 
 - `.qa/`: command and HTTP checks against the app booted by compose.
 - `qa-browser/`: the same app, with `flavour: web` so QAre drives a browser.
+- `qa-script/` (branch `442-script-browser` only): a browser profile whose app, in
+  `script-app/`, starts from its `package.json` script (`npm start`), for
+  ViviDynamics/coordinare#442.
 
 Nothing here is a product. Issues and pull requests in this repository are
 test fixtures for coordinare runs.
