@@ -1,0 +1,7 @@
+# The stack both QAre profiles boot. QAre picks a free port for each run and passes it as
+# QARE_APP_PORT, so two runs never publish on the same one.
+services:
+  web:
+    build: ./app
+    ports:
+      - "127.0.0.1:${QARE_APP_PORT:-3000}:3000"
